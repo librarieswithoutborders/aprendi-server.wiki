@@ -14,7 +14,7 @@
 
 Heroku Dashboard:  https://dashboard.heroku.com/apps/aprendiserver-staging
 
-# Push to Master
+# Push to Production
 
 - Get latest changes ```git pull origin master``` 
 - Push up to staging ```git push production master```
